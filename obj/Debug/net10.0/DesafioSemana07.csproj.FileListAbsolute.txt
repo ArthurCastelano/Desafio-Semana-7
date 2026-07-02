@@ -1,0 +1,14 @@
+C:\Users\arkes\source\repos\DesafioSemana7\DesafioSemana07\bin\Debug\net10.0\DesafioSemana07.exe
+C:\Users\arkes\source\repos\DesafioSemana7\DesafioSemana07\bin\Debug\net10.0\DesafioSemana07.deps.json
+C:\Users\arkes\source\repos\DesafioSemana7\DesafioSemana07\bin\Debug\net10.0\DesafioSemana07.runtimeconfig.json
+C:\Users\arkes\source\repos\DesafioSemana7\DesafioSemana07\bin\Debug\net10.0\DesafioSemana07.dll
+C:\Users\arkes\source\repos\DesafioSemana7\DesafioSemana07\bin\Debug\net10.0\DesafioSemana07.pdb
+C:\Users\arkes\source\repos\DesafioSemana7\DesafioSemana07\obj\Debug\net10.0\DesafioSemana07.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arkes\source\repos\DesafioSemana7\DesafioSemana07\obj\Debug\net10.0\DesafioSemana07.AssemblyInfoInputs.cache
+C:\Users\arkes\source\repos\DesafioSemana7\DesafioSemana07\obj\Debug\net10.0\DesafioSemana07.AssemblyInfo.cs
+C:\Users\arkes\source\repos\DesafioSemana7\DesafioSemana07\obj\Debug\net10.0\DesafioSemana07.csproj.CoreCompileInputs.cache
+C:\Users\arkes\source\repos\DesafioSemana7\DesafioSemana07\obj\Debug\net10.0\DesafioSemana07.dll
+C:\Users\arkes\source\repos\DesafioSemana7\DesafioSemana07\obj\Debug\net10.0\refint\DesafioSemana07.dll
+C:\Users\arkes\source\repos\DesafioSemana7\DesafioSemana07\obj\Debug\net10.0\DesafioSemana07.pdb
+C:\Users\arkes\source\repos\DesafioSemana7\DesafioSemana07\obj\Debug\net10.0\DesafioSemana07.genruntimeconfig.cache
+C:\Users\arkes\source\repos\DesafioSemana7\DesafioSemana07\obj\Debug\net10.0\ref\DesafioSemana07.dll
